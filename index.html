@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore a beautiful collection of photography in our responsive image gallery.">
+    <title>PixelGallery | Explore the World</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link  rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css\style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">P</span>
+            PixelGallery
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>  
+        </nav>
+
+        <a href="#gallery" class="nav-btn">Explore Gallery ↗</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">✦ THE WORLD IN FRAMES</span>
+
+            <h1>
+                Explore the World<br>
+                Through <span>Images.</span>   
+            </h1>
+
+            <p>
+                Discover beautiful moments, breathtaking places,
+                wildlife and creativity through our photography collection.
+            </p>
+
+            <a href="#gallery" class="primary-btn">Explore Collection ↓</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000"
+                alt="Beautiful mountain lake landscape"
+            >
+            <div class="image-label">
+                <span>FEATURED PHOTOGRAPHY</span>
+                <h3>Nature's Beauty</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <main class="gallery-section" id="gallery">
+
+        <div  class="section-heading">
+            <div>
+                <span class="eyebrow">OUR COLLECTION</span>
+                <h2>Discover Gallery</h2>
+                <p>Every picture tells a unique story.</p>
+            </div>
+
+            <span class="image-count" id="imageCount">16 Images</span>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="nature">Nature</button>
+            <button class="filter-btn" data-category="architecture">Architecture</button>
+            <button class="filter-btn" data-category="animals">Animals</button>
+            <button class="filter-btn" data-category="technology">Technology</button>  
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Images generated through JavaScript -->   
+        </div> 
+
+    </main>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <span  class="eyebrow">ABOUT PIXELGALLERY</span>
+        <h2>Photography is the art of freezing time.</h2>
+        <p>
+            PixelGallery brings together beautiful photographs from
+            different categories, allowing everyone to explore the
+            beauty of our world.
+        </p>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+
+        <div class="lightbox-header">
+            <span class="lightbox-logo">PixelGallery</span>
+            <button class   =   "close-btn" id="closeLightbox" aria-label="Close lightbox">
+                ✕
+            </button>
+        </div>
+
+        <button class="lightbox-nav prev-btn" id="prevBtn" aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+
+            <div class="lightbox-info">
+                <div>
+                    <span id="lightboxCategory"></span>   
+                    <h3 id="lightboxTitle"></h3>
+                </div>
+
+                <span id="lightboxCounter">1   /  16</span>
+            </div>
+        </div>
+
+        <button class="lightbox-nav next-btn" id="nextBtn" aria-label="Next image">
+            &#10095;
+        </button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">
+            <span class="logo-icon">P</span>
+            PixelGallery
+        </a>
+
+        <p>© 2026 PixelGallery. All rights reserved.</p>  
+        <p>Designed with creativity ♥</p>
+    </footer>
+
+    <script src="js\script.js"></script>
+
+</body>
+</html>
